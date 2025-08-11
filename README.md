@@ -37,7 +37,7 @@ This project demonstrates a simplified **market risk modeling workflow** in Pyth
 
 ## **Example Outputs**
 
-### **1️Portfolio Daily Returns with 95% VaR**
+### **️ Portfolio Daily Returns with 95% VaR**
 ![Return Distribution with VaR](images/var_distribution.png)
 
 ---
@@ -47,7 +47,7 @@ This project demonstrates a simplified **market risk modeling workflow** in Pyth
 
 ---
 
-### **3️VaR Breaches Over Time**
+### **️ VaR Breaches Over Time**
 ![VaR Breaches Over Time](images/var_breaches.png)
 
 ---
